@@ -31,10 +31,24 @@
 
 ###
 
-### Posts Requirements
+### Questions and Answers Requirements
 - Users must be able to ask questions.
 - Users must be able to answer questions.
 - Users must be able to edit their questions within an acceptable amount of time.
 - Users must be able to edit their answers within an acceptable amount of time.
 - Users must be able to save questions and answers.
 - A user must be able to recieve a notification when another user answers their question.
+
+###
+
+### Posts Requirements
+- USers must be able to make a post.
+- Users must be able to allow or block comments on their posts.
+
+###
+
+### Discussions Requirements
+
+
+
+###
